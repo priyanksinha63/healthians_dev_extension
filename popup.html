@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes Console</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>📝 Notes Console</h1>
+      <p class="subtitle">Create, Read, Update & Delete</p>
+    </header>
+
+    <!-- Create/Edit Note Section -->
+    <div class="note-editor">
+      <input 
+        type="text" 
+        id="noteTitle" 
+        placeholder="Note title..." 
+        class="input-title"
+      >
+      <textarea 
+        id="noteContent" 
+        placeholder="Write your note here..." 
+        class="input-content"
+        rows="4"
+      ></textarea>
+      <div class="editor-actions">
+        <button id="saveBtn" class="btn btn-primary">
+          <span class="btn-icon">💾</span> Save Note
+        </button>
+        <button id="clearBtn" class="btn btn-secondary">
+          <span class="btn-icon">🗑️</span> Clear
+        </button>
+      </div>
+      <input type="hidden" id="editingId" value="">
+    </div>
+
+    <!-- Search Section -->
+    <div class="search-section">
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="🔍 Search notes..." 
+        class="search-input"
+      >
+    </div>
+
+    <!-- Notes List -->
+    <div class="notes-list" id="notesList">
+      <div class="empty-state">
+        <span class="empty-icon">📋</span>
+        <p>No notes yet. Create your first note!</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span id="noteCount">0 notes</span>
+      <button id="exportBtn" class="btn btn-small">Export</button>
+      <button id="oracleBtn" class="btn btn-small btn-oracle">Open Oracle</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
